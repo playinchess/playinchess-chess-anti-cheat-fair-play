@@ -1,6 +1,6 @@
-# Fair play at PlayInChess
+# PlayInChess Fair Play: Online Chess Anti-Cheat, Public Tribunal and Moderation
 
-**How [PlayInChess](https://playinchess.com) keeps live chess and chess puzzles fair: what the server checks, what gets recorded, how cheating is detected, and how the public Tribunal, appeals and moderation work.**
+**[PlayInChess](https://playinchess.com) is an online chess platform for live games, chess variants and puzzles — free or for real stakes. This is how it keeps every game fair: what the server checks, what gets recorded, how cheating is detected, and how the public Tribunal, appeals and moderation work.**
 
 Some games on PlayInChess are played for real stakes. Online, one player with an engine can take money from everyone else, so fair play is part of the product's design. This repository explains that design in plain language, using the same rules and wording players see on the site.
 
