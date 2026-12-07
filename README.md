@@ -6,6 +6,12 @@ Some games on PlayInChess are played for real stakes. Online, one player with an
 
 > The live, authoritative version is at **[playinchess.com/fair-play](https://playinchess.com/fair-play)**. If this page and the site ever disagree, the site wins.
 
+### Watch: how PlayInChess works
+
+[![How PlayInChess Works: Fair Play, Anti-Cheat & Payments (video)](https://img.youtube.com/vi/pwswQLXS2a8/maxresdefault.jpg)](https://www.youtube.com/watch?v=pwswQLXS2a8 "How PlayInChess Works: Fair Play, Anti-Cheat & Payments")
+
+*Video: [How PlayInChess Works: Fair Play, Anti-Cheat & Payments](https://www.youtube.com/watch?v=pwswQLXS2a8) on YouTube.*
+
 ![The fair-play page on playinchess.com](images/fair-play-page.png)
 
 ---
@@ -225,6 +231,7 @@ Exact detection thresholds, signal weights, hold levels, review cadence and how 
 
 ## Links
 
+- Video, how PlayInChess works: **https://www.youtube.com/watch?v=pwswQLXS2a8**
 - Fair play, live: **https://playinchess.com/fair-play**
 - Play: **https://playinchess.com**
 - Puzzles: **https://playinchess.com/puzzles**
